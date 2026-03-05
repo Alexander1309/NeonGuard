@@ -1,0 +1,13 @@
+<!-- Placeholder para sabana.webp -->
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <rect x="50" y="50" width="300" height="200" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="120" cy="120" r="8" fill="#2563EB"/>
+  <circle cx="180" cy="140" r="8" fill="#2563EB"/>
+  <circle cx="240" cy="120" r="8" fill="#2563EB"/>
+  <circle cx="280" cy="160" r="8" fill="#2563EB"/>
+  <path d="M100 180 Q200 160 300 180" stroke="#60A5FA" stroke-width="3" fill="none"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2563EB">
+    Sábana con Sensores
+  </text>
+</svg>

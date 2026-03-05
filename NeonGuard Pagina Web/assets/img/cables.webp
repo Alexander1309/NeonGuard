@@ -1,0 +1,11 @@
+<!-- Placeholder para cables.webp -->
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <path d="M50 150 Q100 100 150 150 Q200 200 250 150 Q300 100 350 150" stroke="#2563EB" stroke-width="8" fill="none"/>
+  <rect x="40" y="140" width="20" height="20" rx="5" fill="#60A5FA"/>
+  <rect x="340" y="140" width="20" height="20" rx="5" fill="#3B82F6"/>
+  <circle cx="200" cy="180" r="15" fill="#2563EB"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2563EB">
+    Cables y Adaptadores
+  </text>
+</svg>

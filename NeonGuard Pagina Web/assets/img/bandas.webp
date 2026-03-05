@@ -1,0 +1,10 @@
+<!-- Placeholder para bandas.webp -->
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <ellipse cx="200" cy="100" rx="80" ry="20" fill="#2563EB"/>
+  <ellipse cx="200" cy="150" rx="80" ry="20" fill="#60A5FA"/>
+  <ellipse cx="200" cy="200" rx="80" ry="20" fill="#3B82F6"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2563EB">
+    Bandas y Correas
+  </text>
+</svg>

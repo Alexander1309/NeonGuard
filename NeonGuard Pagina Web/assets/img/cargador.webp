@@ -1,0 +1,11 @@
+<!-- Placeholder para cargador.webp -->
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <rect x="150" y="100" width="100" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="180" y="80" width="40" height="20" rx="5" fill="#2563EB"/>
+  <circle cx="200" cy="160" r="20" fill="#60A5FA"/>
+  <path d="M190 150 L200 170 L210 150" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2563EB">
+    Cargador Base
+  </text>
+</svg>

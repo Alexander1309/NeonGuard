@@ -1,0 +1,13 @@
+<!-- Placeholder para pulsera.webp -->
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#F8FAFC"/>
+  <ellipse cx="200" cy="150" rx="100" ry="60" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="160" y="120" width="80" height="60" rx="15" fill="#2563EB"/>
+  <circle cx="200" cy="150" r="15" fill="#60A5FA"/>
+  <rect x="190" y="140" width="20" height="4" fill="#FFFFFF"/>
+  <rect x="190" y="150" width="20" height="4" fill="#FFFFFF"/>
+  <rect x="190" y="160" width="20" height="4" fill="#FFFFFF"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2563EB">
+    Pulsera Biométrica
+  </text>
+</svg>

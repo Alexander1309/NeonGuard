@@ -1,0 +1,14 @@
+<!-- Placeholder para hero-neonguard.webp -->
+<svg width="900" height="600" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="600" fill="#EFF6FF"/>
+  <rect x="50" y="50" width="800" height="500" rx="20" fill="#2563EB" opacity="0.1"/>
+  <circle cx="200" cy="200" r="80" fill="#2563EB" opacity="0.3"/>
+  <rect x="350" y="150" width="200" height="100" rx="10" fill="#2563EB" opacity="0.5"/>
+  <rect x="600" y="180" width="150" height="60" rx="8" fill="#2563EB" opacity="0.4"/>
+  <text x="450" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563EB">
+    Kit NeonGuard
+  </text>
+  <text x="450" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#64748B">
+    Sábana + Pulsera + App
+  </text>
+</svg>

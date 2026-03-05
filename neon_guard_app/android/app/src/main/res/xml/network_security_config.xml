@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permite cleartext para todas las conexiones (temporal, para diagnóstico) -->
+    <base-config cleartextTrafficPermitted="true" />
+
+    <!-- También mantenemos configuración por dominio si quieres restringir luego -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">192.168.0.50</domain>
+    </domain-config>
+</network-security-config>
