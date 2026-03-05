@@ -51,17 +51,10 @@ En el código actual:
 
 ```mermaid
 flowchart LR
-  ESP[ESP32 DevKit v1 (Servidor)
-  - FSR (peso/mov)
-  - WiFiManager portal
-  - WebSocket :81] -- "JSON estado / broadcast" --> APP[App Flutter (neon_guard_app)
-  Dashboard + notificaciones]
-  TEST[Cliente de prueba (Python)
-  simula JSON] -- "JSON -> WS :81" --> ESP
-  IA[IA (Python)
-  export model_data.h] -. "artefacto" .-> ESP
-  WEB[Web oficial (HTML/CSS/JS)
-  landing + tienda] -. "no integra HW" .-> APP
+  ESP["ESP32 DevKit v1 (Servidor)<br/>FSR (peso/mov)<br/>WiFiManager portal<br/>WebSocket :81"] -- "JSON estado / broadcast" --> APP["App Flutter (neon_guard_app)<br/>Dashboard + notificaciones"]
+  TEST["Cliente de prueba (Python)<br/>Simula JSON"] -- "JSON → WS :81" --> ESP
+  IA["IA (Python)<br/>Export model_data.h"] -. "artefacto" .-> ESP
+  WEB["Web oficial (HTML/CSS/JS)<br/>Landing + tienda"] -. "no integra HW" .-> APP
 ```
 
 ---
